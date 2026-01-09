@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Videograph Template">
+    <meta name="keywords" content="Videograph, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Videograph Studio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Css Styles -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+    <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+    <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="icon" href="./img/videoicon.png" type="image/png">
+</head>
+
+<body>
+    <!-- Page Preloder -->
+  
+
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-2">
+                    <div class="header__logo">
+                        <a href="./index.html"><img src="img/logo.png" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-10">
+                    <div class="header__nav__option">
+                        <nav class="header__nav__menu mobile-menu">
+                            <ul>
+                                  <li class="active"><a href="#">Home</a>
+                                    <ul class="dropdown">
+                                        <li><a href="./index.html">Home 1</a></li>
+                                        <li><a href="./index2.html">Home 2</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="./about.html">About</a></li>
+                                <li><a href="./portfolio.html">Portfolio</a></li>
+                                <li><a href="./services.html">Services</a></li>
+                              
+                                <li><a href="./contact.html">Contact</a></li>
+                                 <button class="themeToggle btn btn-sm">🌙</button>
+
+       <button
+  class="rtlToggle"
+  class="w-10 h-10 rounded-md text-white font-semibold"
+  style="background-color:white;"
+>
+          <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="20"
+    height="20"
+    viewBox="0 0 24 24"
+    fill="currentColor"
+  >
+    <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm6.93 6h-3.17a15.4 15.4 0 00-1.6-3.56A8.03 8.03 0 0118.93 8zM12 4.07A13.5 13.5 0 0114.44 8H9.56A13.5 13.5 0 0112 4.07zM5.07 8A8.03 8.03 0 019.84 4.44 15.4 15.4 0 008.24 8H5.07zM4.07 10h3.64a17.2 17.2 0 000 4H4.07a7.96 7.96 0 010-4zm1 6h3.17a15.4 15.4 0 001.6 3.56A8.03 8.03 0 015.07 16zM12 19.93A13.5 13.5 0 019.56 16h4.88A13.5 13.5 0 0112 19.93zM18.93 16a8.03 8.03 0 01-4.77 3.56A15.4 15.4 0 0015.76 16h3.17zM19.93 14h-3.64a17.2 17.2 0 000-4h3.64a7.96 7.96 0 010 4z"/>
+  </svg>
+        </button>
+                            </ul>
+                        </nav>
+                          
+                        <div class="header__nav__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                            <a href="#"><i class="fa fa-dribbble"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-youtube-play"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="mobile-menu-wrap"></div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+  
+
+<style>
+/* ========== COMMON ========== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.spad {
+  padding: 80px 0;
+}
+
+.section-title span {
+  color: #00bfe7;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.section-title h2 {
+  font-size: 36px;
+  margin-top: 10px;
+}
+
+/* ========== HERO ========== */
+.home-hero {
+  position: relative;
+  height: 90vh;
+  background: url("img/hero/home2.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.hero-content {
+  position: relative;
+  color: #fff;
+ 
+}
+
+.hero-content span {
+  color: #00bfe7;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+html[data-theme="dark"] .hero-content span,
+html[data-theme="dark"] .hero-content h1,
+html[data-theme="dark"] .hero-content p {
+  color: #ffffff !important;
+}
+.hero-content h1 {
+  font-size: 50px;
+  margin: 15px 0;
+  color:#fff;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.primary-btn {
+  background: #00bfe7;
+  color: #fff;
+  padding: 12px 35px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+/* ========== ABOUT ========== */
+.about__image {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+}
+
+/* ========== MISSION / VISION / VALUES ========== */
+.mvv__item {
+  background: #fff;
+  padding: 40px 25px;
+  border-radius: 8px;
+  height: 100%;
+}
+
+.mvv__item h4 {
+  margin-bottom: 15px;
+}
+
+/* ========== FEATURES ========== */
+.feature__item {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.feature__item h5 {
+  margin-bottom: 10px;
+}
+
+/* ========== SERVICES ========== */
+.services {
+  /* background: ; */
+}
+
+.service__item {
+  background: #000;
+  padding: 30px;
+  border-radius: 8px;
+  height: 100%;
+}
+
+.service__item h4 {
+  color: #00bfe7;
+}
+html[data-theme="dark"] .service__item h4 {
+  color: #00bfe7 !important;
+}
+html[data-theme="dark"] .service__item p {
+  color: #fff !important;
+}
+.col-lg-6 span{
+    color:#fff;
+}
+.col-lg-6 h2{
+    color:#fff;
+}
+.col-lg-6 p{
+    text-align: justify;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="home-hero">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-7">
+        <div class="hero-content">
+          <span>Creative Videography Studio</span>
+          <h1>We Create Powerful Visual Stories</h1>
+          <p>
+            Professional videography services for brands, events, products, and digital platforms.
+          </p>
+          <a href="#" class="primary-btn">View Portfolio</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section class="about spad">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <span>About Us</span>
+        <h2>Who We Are</h2>
+        <br>
+        <p>
+          We are a professional videography studio focused on cinematic storytelling.
+          From planning to post-production, we deliver visually stunning videos
+          that connect audiences with brands.
+        </p>
+         <p>
+          We are a professional videography studio focused on cinematic storytelling.
+          From planning to post-production, we deliver visually stunning videos
+          that connect audiences with brands.We are a professional videography studio focused on cinematic storytelling.
+          From planning to post-production, we deliver visually stunning videos
+          that connect audiences with brands.
+        </p>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="about__image" style="background-image:url('img/hero/about3.avif');"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= MISSION / VISION / VALUES ================= -->
+
+<!-- ================= SERVICES ================= -->
+<section class="services spad text-white">
+  <div class="container">
+    <div class="section-titlee text-center mb-5">
+      <span>What We Do</span>
+      <h2>Our Services</h2>
+    </div>
+
+    <div class="row">
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="service__item">
+          <h4>Corporate Videos</h4>
+          <p>Professional brand and business videos.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="service__item">
+          <h4>Event Coverage</h4>
+          <p>Weddings, concerts, conferences, and launches.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="service__item">
+          <h4>Commercial Ads</h4>
+          <p>High-impact advertising and promotional videos.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="service__item">
+          <h4>Product Videos</h4>
+          <p>Creative product showcase videos.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="service__item">
+          <h4>Post Production</h4>
+          <p>Editing, color grading, motion graphics.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="service__item">
+          <h4>Social Media Content</h4>
+          <p>Short-form videos for digital platforms.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about spad">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <span>What We Do Best</span>
+        <h2>Why Choose Our Studio</h2>
+        <br>
+        <p>
+          We bring together technical expertise and creative vision. With professional equipment, an experienced team, and a commitment to excellence, we ensure every project meets the highest production standards.
+        </p>
+         <p>
+          Our videos are optimized for websites, social media, and marketing campaigns. We understand digital audiences and create content that performs across platforms while maintaining cinematic quality, we deliver visually stunning videos
+          that connect audiences with brands.From corporate films and brand stories to event coverage and promotional videos, we offer end-to-end videography services. Our expertise includes filming, editing, color grading, motion graphics, and post-production support
+        </p>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="about__image" style="background-image:url('img/work/flim.avif');"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Call To Action Section Begin -->
+    <section class="callto spad set-bg" data-setbg="img/calltos-bg.jpg">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="callto__text">
+                        <h2>Needs a Best Videographer Team?</h2>
+                        <p>We are here for your memories to cheers!</p>
+                        <a href="#">Start your stories</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Call To Action Section End -->
+
+    <!-- Footer Section Begin -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6">
+                        <div class="footer__top__logo">
+                            <a href="index.html"><img src="img/logo.png" alt=""></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="footer__top__social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                            <a href="#"><i class="fa fa-dribbble"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                            <a href="#"><i class="fa fa-youtube-play"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__option">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                        <div class="footer__option__item">
+                            <h5>About us</h5>
+                            <p>Formed in 2006 by Matt Hobbs and Cael Jones, Videoprah is an award-winning, full-service
+                                production company specializing.</p>
+                            <a href="#" class="read__more">Read more <span class="arrow_right"></span></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-3">
+                        <div class="footer__option__item">
+                            <h5>Who we are</h5>
+                            <ul>
+                                <li><a href="#">Team</a></li>
+                                <li><a href="#">Carrers</a></li>
+                                <li><a href="#">Contact us</a></li>
+                                <li><a href="#">Locations</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-3">
+                        <div class="footer__option__item">
+                            <h5>Our work</h5>
+                            <ul>
+                                <li><a href="#">Feature</a></li>
+                                <li><a href="#">Latest</a></li>
+                                <li><a href="#">Browse Archive</a></li>
+                                <li><a href="#">Video for web</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <div class="footer__option__item">
+                            <h5>Newsletter</h5>
+                            <p>Videoprah is an award-winning, full-service production company specializing.</p>
+                            <form action="#">
+                                <input type="text" placeholder="Email">
+                                <button type="submit"><i class="fa fa-send"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__copyright">
+                <div class="row">
+                    <div class="col-lg-12 text-center">
+                        <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                        <p class="footer__copyright__text"> &copy;
+                            <script>
+                                document.write(new Date().getFullYear());
+                            </script>
+                            Videograph. All rights reserved 
+                        </p>
+                        <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <!-- Js Plugins -->
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/mixitup.min.js"></script>
+    <script src="js/masonry.pkgd.min.js"></script>
+    <script src="js/jquery.slicknav.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+      <script src="js/themertl.js"></script>
+</body>
+
+</html>
