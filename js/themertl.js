@@ -157,3 +157,14 @@ $(document).ready(function () {
 });
 
 })
+
+  window.addEventListener("scroll", function () {
+    const header = document.querySelector(".header");
+
+    if (window.scrollY > 50) {
+      header.classList.add("sticky-active");
+    } else {
+      header.classList.remove("sticky-active");
+    }
+  });
+
